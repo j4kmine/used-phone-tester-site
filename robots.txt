@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://j4kmine.github.io/used-phone-tester-site/sitemap.xml
